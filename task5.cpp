@@ -13,13 +13,11 @@ void showfile(char name[])
         return;
     }
     char str0[301];
-    cout<<"--- Содержимое файла "<<name<<" ---"<<endl;
+    cout<<"Содержимое файла "<<name<<":"<<endl;
     while (fin.getline(str0,301)) {
         cout<<str0<<endl;
     }
-    cout<<"---------------------------------"<<endl;
     fin.close();
-
 
 }
 int main()
